@@ -2,7 +2,7 @@
 
 ## What this is
 
-A CLI tool that sorts named rules (targets) in Bazel BUILD files alphabetically by name, using `github.com/bazelbuild/buildtools/build` — the same parser as buildozer and buildifier.
+A CLI tool that sorts named rules (targets) in Bazel BUILD files alphabetically by name, using `github.com/bazel-contrib/buildtools/v10/build` — the same parser as buildozer and buildifier.
 
 ## Key design decisions
 
