@@ -2,10 +2,13 @@
 
 VERSION := $(shell git describe --tags --always --dirty)
 
-all: format build test vet lint
+all: format tidy build test vet lint
 
 format:
 	gofmt -w .
+
+tidy:
+	go mod tidy
 
 build:
 	go build -ldflags "-X main.version=$(VERSION)" ./...
